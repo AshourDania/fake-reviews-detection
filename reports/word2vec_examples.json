@@ -1,0 +1,38 @@
+{
+  "most_similar_bad": [
+    [
+      "terrible",
+      0.544
+    ],
+    [
+      "bore",
+      0.499
+    ],
+    [
+      "horrible",
+      0.496
+    ],
+    [
+      "stupid",
+      0.485
+    ],
+    [
+      "annoy",
+      0.483
+    ],
+    [
+      "ok",
+      0.474
+    ],
+    [
+      "poor",
+      0.448
+    ],
+    [
+      "okay",
+      0.439
+    ]
+  ],
+  "similarity_cheap_inexpensive": 0.271,
+  "similarity_great_awesome": 0.408
+}
