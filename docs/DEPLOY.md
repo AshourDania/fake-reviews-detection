@@ -12,19 +12,19 @@ The website in `site/` is a single page that runs the model inside the visitor's
    git init -b main
    git add .
    git commit -m "Fake Reviews Detection: rebuilt project, API and website"
-   git remote add origin https://github.com/<your-username>/fake-reviews-detection.git
+   git remote add origin https://github.com/AshourDania/fake-reviews-detection.git
    git push -u origin main
    ```
 3. In the repo go to **Settings → Pages**, and under *Build and deployment → Source* pick **GitHub Actions**.
 4. Open the **Actions** tab. The "Deploy website to GitHub Pages" run takes about a minute. If it ran before step 3, click it and press **Re-run all jobs**.
-5. Your site is live at `https://<your-username>.github.io/fake-reviews-detection/`. Put that link in your portfolio, and replace `YOUR-USERNAME` on line 3 of `README.md` (you can edit it right on GitHub with the pencil icon).
+5. Your site is live at `https://AshourDania.github.io/fake-reviews-detection/`. Put that link in your portfolio.
 
 The page adds a "Code on GitHub" link by itself when it runs on github.io.
 
 **Optional, for a nice link preview image:** rebuild with your URL and push again:
 ```bash
 cd src
-SITE_URL=https://<your-username>.github.io/fake-reviews-detection/ python build_site.py
+SITE_URL=https://AshourDania.github.io/fake-reviews-detection/ python build_site.py
 ```
 
 ## Running the API

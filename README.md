@@ -1,6 +1,6 @@
 # Fake Reviews Detection
 
-**[Try the live demo →](https://YOUR-USERNAME.github.io/fake-reviews-detection/)**
+**[Try the live demo →](https://ashourdania.github.io/fake-reviews-detection/)**
 
 Detecting computer-generated product reviews with NLP and machine learning: a senior project from the University of Jeddah (2024), rebuilt end to end in 2026 with a REST API and a live web demo.
 
@@ -73,6 +73,8 @@ Detecting computer-generated product reviews with NLP and machine learning: a se
 ## Run it
 
 ```bash
+git clone https://github.com/AshourDania/fake-reviews-detection.git
+cd fake-reviews-detection
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 uvicorn app.main:app --reload
@@ -112,7 +114,7 @@ cd .. && pytest
 
 ## Deploy
 
-- **Website (free, recommended):** push to GitHub and set *Settings → Pages → Source* to **GitHub Actions**. The included workflow publishes `site/` to `https://<user>.github.io/fake-reviews-detection/`. It runs the TF-IDF + Logistic Regression model (94.8%) in the visitor's browser.
+- **Website (free, recommended):** push to GitHub and set *Settings → Pages → Source* to **GitHub Actions**. The included workflow publishes `site/` to [https://ashourdania.github.io/fake-reviews-detection/](https://ashourdania.github.io/fake-reviews-detection/). It runs the TF-IDF + Logistic Regression model (94.8%) in the visitor's browser.
 - **API:** runs locally (see *Run it* above). A `Dockerfile` is included if you want to host it later.
 
 Step-by-step instructions: [docs/DEPLOY.md](docs/DEPLOY.md).

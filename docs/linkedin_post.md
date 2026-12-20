@@ -22,8 +22,8 @@ For our senior project at the University of Jeddah, my team and I built a model 
 • The strongest "human" signals were tiny words like "at", "even", "though" and "but". Removing stopwords, a standard NLP step, would have thrown that signal away.
 • Rebuilding it taught me as much as building it: fixing a label-encoding bug lifted our CNN from 65% to 94%.
 
-Try the demo: [link]
-Code: [GitHub link]
+Try the demo: https://ashourdania.github.io/fake-reviews-detection/
+Code: https://github.com/AshourDania/fake-reviews-detection
 
 Thank you to my teammates Malak Ghamri and Renad Yar, and to our supervisor Dr. Heba Fasihuddin.
 
